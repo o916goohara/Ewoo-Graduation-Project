@@ -800,7 +800,7 @@ export default function App() {
                   </div>
                 </div>
                 <div className="flex flex-col gap-8">
-                  <PhotoSlot caption="우리 학교, 어느 날" />
+                  <PhotoSlot src="/photos/ewooschool.jpg" caption="우리 학교, 어느 날 · 사진: 김경태 (@kyoungtae.eh.kim)" />
                 </div>
               </div>
               <PageNum n="01" />
@@ -875,6 +875,7 @@ export default function App() {
                   desc="처음으로 간 캠프"
                 />
                 <EventStory
+                  src="/photos/googgam.jpeg"
                   caption="공감캠프"
                   paragraphs={[
                     "1학년 때 우리는 서울시립대학교 UOS 강촌유스호스텔로 공감캠프를 떠났다. 아직 서로를 알아 가던 시기였고, 처음으로 팀을 이루어 여러 활동을 함께했다. 각자 다른 생각과 방식으로 움직이던 친구들이 하나의 팀이 되어 호흡을 맞춰 보았다. 서로의 의견을 듣고 함께 움직이면서 평소에는 잘 몰랐던 친구들의 모습도 조금씩 알게 된 순간이었던 것 같다.",
@@ -902,6 +903,7 @@ export default function App() {
                 />
                 <EventStory
                   tall
+                  src="/photos/history.jpeg"
                   caption="역사캠프"
                   paragraphs={[
                     "1학년 역사캠프에서는 공주한옥마을에 머물며 공주 지역의 역사 유적을 방문했다. 무령왕릉을 비롯한 여러 장소를 둘러보고, 국립공주박물관에서는 백제의 역사와 유물을 살펴보았다. 특히 무령왕릉에서 발견된 상상의 동물인 진묘수와 화려한 금제 유물도 볼 수 있었다.",
@@ -936,6 +938,7 @@ export default function App() {
                   desc="정약용펀그라운드에서 보낸 캠프"
                 />
                 <EventStory
+                  src="/photos/myeongsang.jpg"
                   caption="명상캠프"
                   paragraphs={[
                     "2학년 때 우리는 정약용펀그라운드 유스호스텔에서 명상캠프를 진행했다. 색을 통해 자신이 어떤 사람인지 탐구하는 시간을 가지기도 하고, 걷기 명상과 왁자지껄 명상도 했다. 평소에는 깊이 생각하지 않았던 자신의 모습이나 성향을 돌아보는 활동이었다. 자신에 대해 알아보는 동시에 같은 활동을 하는 친구들의 서로 다른 모습도 볼 수 있었다.",
@@ -962,6 +965,7 @@ export default function App() {
                 />
                 <EventStory
                   tall
+                  src="/photos/nabasi.jpeg"
                   caption="나바시"
                   paragraphs={[
                     "2학년 나바시는 '나를 바라보는 시간'의 줄임말이다. 우리는 자신의 관심사나 궁금했던 것을 주제로 정하고 학기 동안 탐구했다. 패션, 움직임, 창작, 창업, 내면 탐색, 사회 탐색 등 다양한 주제가 있었고, 탐구한 결과를 다른 사람들과 공유하는 시간도 가졌다.",
@@ -996,6 +1000,7 @@ export default function App() {
                 />
                 <EventStory
                   tall
+                  src="/photos/goondoncha.jpeg"
                   caption="공동체활동"
                   paragraphs={[
                     "3학년 공동체활동은 학교 밖으로 나가 직접 사회를 탐구하고 활동하는 프로젝트였다. 각자의 주제에 따라 자료를 조사하고, 관련된 장소를 방문하거나 프로그램을 기획했다. 조사한 내용을 바탕으로 실제 활동을 진행하면서 교실 안에서 정보를 알아보는 것과는 다른 경험을 했다.",
@@ -1046,6 +1051,7 @@ export default function App() {
             <section id="sports" className="px-16 pb-20">
               <ChapterHeading number="II — 01" korean="체육대회" english="Sports Day" />
               <EventStory
+                src="/photos/jool.jpeg"
                 caption="체육대회"
                 paragraphs={[
                   "체육대회는 평소 교실에서 지내던 모습과는 다르게 고등학생들까지 함께 어울릴 수 있는 시간이었다. 직접 경기에 참여하는 친구도 있었고, 경기를 지켜보며 응원하는 친구도 있었다. 같은 경기를 보면서 함께 반응하고 결과를 기다리는 동안 평소보다 활기찬 분위기가 이어졌다.",
@@ -1072,6 +1078,7 @@ export default function App() {
               <ChapterHeading number="II — 02" korean="축제" english="School Festival" />
               <EventStory
                 tall
+                src="/photos/chookjae.jpeg"
                 caption="축제"
                 paragraphs={[
                   "축제는 친구들이 직접 준비한 부스와 공연을 함께 즐기는 날이다. 그중 가장 특별한 순간을 뽑자면 대부분 만들자구나를 떠올릴 것 같다. 만들자구나는 반별로 축제준비위원회에서 제시한 주제를 바탕으로 이야기를 창작하거나 재구성해 10~15분 정도의 연극을 만드는 활동이다. 하나의 작품을 완성하기 위해 반 친구들이 함께 의견을 나누고, 한 달이 넘는 기간 동안 모두가 열심히 준비한다.",
