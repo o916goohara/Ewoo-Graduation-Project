@@ -782,7 +782,7 @@ export default function App() {
                     className="text-[11px] uppercase tracking-[0.2em] text-[#8A8A8A] mb-5"
                     style={{ fontFamily: "var(--font-sans)" }}
                   >
-                    다정함으로 바라본 우리 학교
+                    다정함으로 바라본 우리 학년
                   </p>
                   <div
                     className="text-sm text-[#444444] leading-[1.9] space-y-5 break-keep"
@@ -1130,7 +1130,7 @@ export default function App() {
                 className="text-[10px] text-[#C5C2BB]"
                 style={{ fontFamily: "var(--font-sans)" }}
               >
-                다정함으로 바라본 우리 학교
+                다정함으로 바라본 우리 학년
               </p>
             </footer>
           </div>
